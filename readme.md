@@ -75,11 +75,10 @@ Hyperparameters were tuned via **5-fold stratified cross-validation** on the tra
 
 ---
 
-## Limitations & Future Work
+## Limitations
 
 - **Lexical Overlap Dependency:** Because classification relies on matching lemmatized tokens against training-derived vocabularies, performance may degrade on books with substantially different vocabularies.
 - **Small Evaluation Set:** With 49 test books, each single prediction shifts accuracy by `2.04%`.
-- **Next Steps:** Incorporate semantic representations (e.g., sentence embeddings) to capture meaning beyond exact lexical matches, and explore richer visual feature extractors for book covers.
 
 ---
 
